@@ -1,0 +1,323 @@
+{
+  "updated": "2026-12-29T14:52:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "tasks": [
+    {
+      "id": "deepthought-assignment",
+      "title": "DeepThought assignment",
+      "company": "DeepThought CultureTech",
+      "role": "AI EBITDA Growth Analyst",
+      "pay": "₹15,000–20,000/month listing; role page says ₹5,000 month one, then ₹15,000",
+      "kind": "Internship",
+      "location": "Remote",
+      "deadline": "2026-12-30T23:59:00+05:30",
+      "deadlineLabel": "30 Dec",
+      "tag": "deadline",
+      "summary": "Two steps in their own order: the WhatsApp to their CEO first, then the mindmap and the video.",
+      "steps": [
+        "Step 1: send their CEO the WhatsApp with your answers to the situation questions, the company-numbers question and the one-minute English voice note.",
+        "Step 2: within 24 hours of that, send the mindmap and the video.",
+        "Nothing is submitted on Internshala; this goes through the role page and WhatsApp."
+      ],
+      "links": [
+        {
+          "label": "Role page",
+          "url": "https://sainikpuri.deepthought.education/ai-ebitda-analyst-remote"
+        }
+      ]
+    },
+    {
+      "id": "aarveta-practical",
+      "title": "Aarveta practical",
+      "company": "Aarveta",
+      "role": "Software Development Engineer",
+      "pay": "₹4–7 LPA",
+      "kind": "Full-time",
+      "location": "Pune, hybrid",
+      "deadline": "2026-12-31T20:33:00+05:30",
+      "deadlineLabel": "31 Dec, 8:33 PM",
+      "tag": "deadline",
+      "summary": "One attempt. It needs your CallGuard username from their portal, and the code should be read before anything is submitted.",
+      "steps": [
+        "Open the practical on Aarveta's portal and read their code before you change anything.",
+        "Send me the CallGuard username from their portal so the submission can go in.",
+        "Submit before 8:33 PM on 31 Dec. There is no second attempt."
+      ],
+      "links": []
+    },
+    {
+      "id": "lexatron-step2",
+      "title": "LEXATRON step 2",
+      "company": "LEXATRON India 2027",
+      "role": "Competition entry, team of two with Vaibhav Kurkute",
+      "pay": "No pay; competition. Registration LX27-ZJPT97",
+      "kind": "Competition",
+      "location": "Online",
+      "deadline": "2026-12-31T23:59:00+05:30",
+      "deadlineLabel": "31 Dec, 11:59 PM",
+      "tag": "deadline",
+      "summary": "The 6-page proposal is written and ready. Three things are yours before it goes up.",
+      "steps": [
+        "Read the proposal I sent (5 pages plus the flow diagram, Theme 1 Access to Justice).",
+        "Get Vaibhav's sign-off on the legal framing and the name; change the name if you want a different one.",
+        "Fix your branch on the registration if the portal allows it: it says Computer Engineering, it should say IT.",
+        "Upload at lexatronindia.com/login with either team email before 11:59 PM on 31 Dec."
+      ],
+      "links": [
+        {
+          "label": "Upload at LEXATRON",
+          "url": "https://lexatronindia.com/login"
+        }
+      ]
+    },
+    {
+      "id": "eduskills-cohort22",
+      "title": "EduSkills: finish Cohort 21 activities",
+      "company": "EduSkills",
+      "role": "Virtual internship, current cohort",
+      "pay": "Not stated",
+      "kind": "Internship",
+      "location": "Online",
+      "deadline": "2027-01-01T00:00:00+05:30",
+      "deadlineLabel": "Before 1 Jan",
+      "tag": "deadline",
+      "summary": "Cohort 22 opens on 1 Jan. Whatever is still pending in the current virtual internship has to be closed before then.",
+      "steps": [
+        "Log in to EduSkills and open the current virtual internship.",
+        "Finish every activity still showing as pending.",
+        "Check the progress bar shows complete before 1 Jan."
+      ],
+      "links": []
+    },
+    {
+      "id": "skg-round2",
+      "title": "SKG Real Estate Round 2",
+      "company": "SKG Real Estate Developers LLP",
+      "role": "AI Product Development Intern",
+      "pay": "₹6,000–15,000/month",
+      "kind": "Internship",
+      "location": "Work from home",
+      "deadline": "2027-01-01T23:59:00+05:30",
+      "deadlineLabel": "Around 1 Jan",
+      "tag": "deadline",
+      "summary": "A 5-page Google Form and a 2-minute video. This is the last chance on it.",
+      "steps": [
+        "Open the form and go through all 5 pages.",
+        "Record the 2-minute video.",
+        "Paste your project links where it asks.",
+        "Submit the form in one sitting; it does not save partway."
+      ],
+      "links": [
+        {
+          "label": "Round 2 Google Form",
+          "url": "https://forms.gle/1puFVw6K365htYeL8"
+        }
+      ]
+    },
+    {
+      "id": "sure-interview",
+      "title": "Sure interview: pick a direction",
+      "company": "Sure (Vittancial Technovations)",
+      "role": "Product Engineer Intern",
+      "pay": "₹20,000/month, ₹10 LPA on conversion",
+      "kind": "Internship",
+      "location": "Mumbai, Mulund West",
+      "deadline": "2027-01-06T23:59:00+05:30",
+      "deadlineLabel": "6 Jan",
+      "tag": "decision",
+      "summary": "The interview is on 6 Jan. Before it, pick the solution direction you want to present.",
+      "steps": [
+        "Pick one direction for the credit-score task and tell me which one.",
+        "Rehearse the walkthrough against that direction.",
+        "Interview on 6 Jan."
+      ],
+      "links": []
+    },
+    {
+      "id": "bny-associate-fullstack",
+      "title": "BNY application, half filled",
+      "company": "BNY",
+      "role": "Associate Full-Stack Engineer",
+      "pay": "Not stated",
+      "kind": "Full-time",
+      "location": "Not stated",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "BNY emailed on 27 Dec that the application is still incomplete. It is half filled and waiting to be finished.",
+      "steps": [
+        "Open the application from BNY's reminder mail.",
+        "Finish the remaining fields and the education section.",
+        "Submit and keep the confirmation."
+      ],
+      "links": []
+    },
+    {
+      "id": "infosys-registration",
+      "title": "Infosys registration",
+      "company": "Infosys",
+      "role": "Systems Engineer (2027 batch)",
+      "pay": "Not stated",
+      "kind": "Full-time",
+      "location": "India",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "The registration form would not submit from my browser. Do this one in your own browser.",
+      "steps": [
+        "Open career.infosys.com/register in your own browser.",
+        "Register with dhirajdahale96@gmail.com; the password needs at least one special character.",
+        "Once the account exists, tell me and I take over the eligibility form and the assessment slot."
+      ],
+      "links": [
+        {
+          "label": "career.infosys.com/register",
+          "url": "https://career.infosys.com/register"
+        }
+      ]
+    },
+    {
+      "id": "jci-wd30288911",
+      "title": "Johnson Controls application",
+      "company": "Johnson Controls",
+      "role": "Requisition WD30288911",
+      "pay": "Not stated",
+      "kind": "Not stated",
+      "location": "Not stated",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "Apply in your own browser. The resume is ready to upload.",
+      "steps": [
+        "Open the requisition page.",
+        "Upload your resume and fill the form.",
+        "Submit and send me the confirmation."
+      ],
+      "links": [
+        {
+          "label": "WD30288911",
+          "url": "https://jobs.johnsoncontrols.com/job/WD30288911"
+        }
+      ]
+    },
+    {
+      "id": "satyukt-fullstack",
+      "title": "Satyukt Analytics application",
+      "company": "Satyukt Analytics",
+      "role": "Full Stack",
+      "pay": "Not stated",
+      "kind": "Not stated",
+      "location": "Not stated",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "Their Google Form sits behind a sign-in, so it has to be submitted from your Google account.",
+      "steps": [
+        "Open the form while signed in to your Google account.",
+        "Fill it with the resume I prepared.",
+        "Submit."
+      ],
+      "links": []
+    },
+    {
+      "id": "greendzine-product",
+      "title": "Greendzine: photo upload",
+      "company": "Greendzine Technologies",
+      "role": "Product Development Intern",
+      "pay": "₹25,000/month",
+      "kind": "Internship",
+      "location": "Bengaluru, R&D lab, minimum 3 months",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "Everything is filled except the photo. Upload a photo of yourself and submit.",
+      "steps": [
+        "Open the application.",
+        "Upload a photo of yourself.",
+        "Submit."
+      ],
+      "links": []
+    },
+    {
+      "id": "fouress-id",
+      "title": "Fouress Synergy: ID details",
+      "company": "Fouress Synergy",
+      "role": "Not stated",
+      "pay": "Not stated",
+      "kind": "Not stated",
+      "location": "Not stated",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "Only the ID question is left: pick the ID type and enter the number. The rest of the form is filled.",
+      "steps": [
+        "Open the form.",
+        "Choose the ID type and enter the passport or national ID number yourself.",
+        "Submit."
+      ],
+      "links": []
+    },
+    {
+      "id": "accenture-custom-swe",
+      "title": "Accenture: PAN step",
+      "company": "Accenture",
+      "role": "Custom Software Engineer",
+      "pay": "Not stated",
+      "kind": "Full-time",
+      "location": "Not stated",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "Parked at the PAN field, which only you fill.",
+      "steps": [
+        "Log in to your Accenture careers account.",
+        "Enter your PAN at the step it stopped on.",
+        "Finish and submit the application."
+      ],
+      "links": [
+        {
+          "label": "mycareer.accenture.com",
+          "url": "https://mycareer.accenture.com"
+        }
+      ]
+    },
+    {
+      "id": "secfix-video",
+      "title": "Secfix video",
+      "company": "Secfix",
+      "role": "Backend Engineer, GTM Engineering",
+      "pay": "USD 20,000–32,000/year",
+      "kind": "Full-time",
+      "location": "Remote, India",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "open",
+      "summary": "Every other field is filled and saved. The application needs a 1 to 1.5 minute video on one technical skill you learned in the last six months.",
+      "steps": [
+        "Record 1 to 1.5 minutes on a skill you learned in the last six months and the problem it solved.",
+        "Send me the link.",
+        "I submit the application with the video."
+      ],
+      "links": []
+    },
+    {
+      "id": "hennge-challenge",
+      "title": "HENNGE admission challenge",
+      "company": "HENNGE",
+      "role": "Admission challenge",
+      "pay": "Not stated",
+      "kind": "Not stated",
+      "location": "Not stated",
+      "deadline": null,
+      "deadlineLabel": "No deadline set",
+      "tag": "decision",
+      "summary": "Do it or drop it. Either answer clears it off the list.",
+      "steps": [
+        "Decide: doing the challenge, or dropping it.",
+        "If doing, start it and tell me the deadline it gives you."
+      ],
+      "links": []
+    }
+  ],
+  "completedSeed": []
+}
